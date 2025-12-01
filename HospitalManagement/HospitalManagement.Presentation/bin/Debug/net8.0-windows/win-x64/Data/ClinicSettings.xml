@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfClinicSettings xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ClinicSettings>
+    <ClinicName>City Clinic</ClinicName>
+    <Address>123 Main Street</Address>
+    <Phone>123-456-7890</Phone>
+    <Email>info@clinic.com</Email>
+  </ClinicSettings>
+</ArrayOfClinicSettings>

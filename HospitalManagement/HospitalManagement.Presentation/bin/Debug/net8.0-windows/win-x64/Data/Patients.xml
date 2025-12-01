@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfPatient xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Patient>
+    <PatientId>1</PatientId>
+    <Name>Vijay</Name>
+    <Age>35</Age>
+    <Gender>System.Windows.Controls.ComboBoxItem: Male</Gender>
+    <Phone>9564812345</Phone>
+    <Email>sdsf@dfd.com</Email>
+    <Address>test</Address>
+    <MedicalHistory>serer</MedicalHistory>
+    <CreatedDate>2025-11-29T22:42:28.4768582+05:30</CreatedDate>
+  </Patient>
+</ArrayOfPatient>

@@ -1,0 +1,17 @@
+C:\HospitalManagement\HospitalManagement.Business\bin\Debug\net8.0-windows\HospitalManagement.Business.deps.json
+C:\HospitalManagement\HospitalManagement.Business\bin\Debug\net8.0-windows\HospitalManagement.Business.dll
+C:\HospitalManagement\HospitalManagement.Business\bin\Debug\net8.0-windows\HospitalManagement.Business.pdb
+C:\HospitalManagement\HospitalManagement.Business\bin\Debug\net8.0-windows\HospitalManagement.Data.dll
+C:\HospitalManagement\HospitalManagement.Business\bin\Debug\net8.0-windows\HospitalManagement.Domain.dll
+C:\HospitalManagement\HospitalManagement.Business\bin\Debug\net8.0-windows\HospitalManagement.Domain.pdb
+C:\HospitalManagement\HospitalManagement.Business\bin\Debug\net8.0-windows\HospitalManagement.Data.pdb
+C:\HospitalManagement\HospitalManagement.Business\obj\Debug\net8.0-windows\HospitalManagement.Business.csproj.AssemblyReference.cache
+C:\HospitalManagement\HospitalManagement.Business\obj\Debug\net8.0-windows\HospitalManagement.Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\HospitalManagement\HospitalManagement.Business\obj\Debug\net8.0-windows\HospitalManagement.Business.AssemblyInfoInputs.cache
+C:\HospitalManagement\HospitalManagement.Business\obj\Debug\net8.0-windows\HospitalManagement.Business.AssemblyInfo.cs
+C:\HospitalManagement\HospitalManagement.Business\obj\Debug\net8.0-windows\HospitalManagement.Business.csproj.CoreCompileInputs.cache
+C:\HospitalManagement\HospitalManagement.Business\obj\Debug\net8.0-windows\Hospital.D67EC240.Up2Date
+C:\HospitalManagement\HospitalManagement.Business\obj\Debug\net8.0-windows\HospitalManagement.Business.dll
+C:\HospitalManagement\HospitalManagement.Business\obj\Debug\net8.0-windows\refint\HospitalManagement.Business.dll
+C:\HospitalManagement\HospitalManagement.Business\obj\Debug\net8.0-windows\HospitalManagement.Business.pdb
+C:\HospitalManagement\HospitalManagement.Business\obj\Debug\net8.0-windows\ref\HospitalManagement.Business.dll

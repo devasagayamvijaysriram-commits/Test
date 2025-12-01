@@ -1,0 +1,68 @@
+<UserControl x:Class="HospitalManagement.Presentation.Views.DashboardView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes"
+             xmlns:lvc="clr-namespace:LiveChartsCore.SkiaSharpView.WPF;assembly=LiveChartsCore.SkiaSharpView.WPF">
+    <ScrollViewer>
+        <Grid Margin="20">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <!-- Metrics Cards -->
+            <UniformGrid Grid.Row="0" Columns="4" Margin="0,0,0,20">
+                <materialDesign:Card Margin="5" Padding="20">
+                    <StackPanel>
+                        <TextBlock Text="Total Patients" FontSize="14" Opacity="0.7"/>
+                        <TextBlock Text="{Binding TotalPatients}" FontSize="32" FontWeight="Bold"/>
+                    </StackPanel>
+                </materialDesign:Card>
+
+                <materialDesign:Card Margin="5" Padding="20">
+                    <StackPanel>
+                        <TextBlock Text="Today's Appointments" FontSize="14" Opacity="0.7"/>
+                        <TextBlock Text="{Binding TodayAppointments}" FontSize="32" FontWeight="Bold"/>
+                    </StackPanel>
+                </materialDesign:Card>
+
+                <materialDesign:Card Margin="5" Padding="20">
+                    <StackPanel>
+                        <TextBlock Text="New Patients (Week)" FontSize="14" Opacity="0.7"/>
+                        <TextBlock Text="{Binding NewPatientsThisWeek}" FontSize="32" FontWeight="Bold"/>
+                    </StackPanel>
+                </materialDesign:Card>
+
+                <materialDesign:Card Margin="5" Padding="20">
+                    <Button Content="Refresh" 
+                            Command="{Binding RefreshCommand}"
+                            Style="{StaticResource MaterialDesignRaisedButton}"/>
+                </materialDesign:Card>
+            </UniformGrid>
+
+            <!-- Charts -->
+            <Grid Grid.Row="1">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <materialDesign:Card Grid.Column="0" Margin="5" Padding="20">
+                    <StackPanel>
+                        <TextBlock Text="Monthly Appointments" FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
+                        <lvc:CartesianChart Series="{Binding MonthlyAppointmentSeries}" Height="300"/>
+                    </StackPanel>
+                </materialDesign:Card>
+
+                <materialDesign:Card Grid.Column="1" Margin="5" Padding="20">
+                    <StackPanel>
+                        <TextBlock Text="Status Distribution" FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
+                        <lvc:PieChart Series="{Binding StatusDistributionSeries}" Height="300"/>
+                    </StackPanel>
+                </materialDesign:Card>
+            </Grid>
+        </Grid>
+    </ScrollViewer>
+</UserControl>
+

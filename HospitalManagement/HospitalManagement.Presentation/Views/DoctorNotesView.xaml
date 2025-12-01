@@ -1,0 +1,102 @@
+<UserControl x:Class="HospitalManagement.Presentation.Views.DoctorNotesView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:materialDesign="http://materialdesigninxaml.net/winfx/xaml/themes">
+    <Grid Margin="20">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="300"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Today's Appointments List -->
+        <materialDesign:Card Grid.Column="0" Margin="0,0,10,0" Padding="10">
+            <StackPanel>
+                <TextBlock Text="Today's Appointments" 
+                          FontSize="16" 
+                          FontWeight="Bold" 
+                          Margin="0,0,0,10"/>
+                <ListBox ItemsSource="{Binding TodayAppointments}"
+                        SelectedItem="{Binding SelectedAppointment}"
+                        DisplayMemberPath="PatientId">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <StackPanel Margin="5">
+                                <TextBlock Text="{Binding PatientId, StringFormat='Patient ID: {0}'}" FontWeight="Bold"/>
+                                <TextBlock Text="{Binding Time, StringFormat='Time: {0:hh\\:mm}'}"/>
+                                <TextBlock Text="{Binding Status}"/>
+                            </StackPanel>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </StackPanel>
+        </materialDesign:Card>
+
+        <!-- Notes Form -->
+        <materialDesign:Card Grid.Column="1" Padding="20"
+                            Visibility="{Binding IsEditMode, Converter={StaticResource BooleanToVisibilityConverter}}">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <TextBlock Grid.Row="0" 
+                          Text="Consultation Notes" 
+                          FontSize="18" 
+                          FontWeight="Bold" 
+                          Margin="0,0,0,20"/>
+
+                <TextBox Grid.Row="1" 
+                         materialDesign:HintAssist.Hint="Symptoms *"
+                         Text="{Binding CurrentNote.Symptoms, UpdateSourceTrigger=PropertyChanged}"
+                         TextWrapping="Wrap"
+                         AcceptsReturn="True"
+                         MinHeight="100"
+                         Margin="0,0,0,10"
+                         Style="{StaticResource MaterialDesignOutlinedTextBox}"/>
+
+                <TextBox Grid.Row="2" 
+                         materialDesign:HintAssist.Hint="Diagnosis *"
+                         Text="{Binding CurrentNote.Diagnosis, UpdateSourceTrigger=PropertyChanged}"
+                         TextWrapping="Wrap"
+                         AcceptsReturn="True"
+                         MinHeight="100"
+                         Margin="0,0,0,10"
+                         Style="{StaticResource MaterialDesignOutlinedTextBox}"/>
+
+                <TextBox Grid.Row="3" 
+                         materialDesign:HintAssist.Hint="Prescription *"
+                         Text="{Binding CurrentNote.Prescription, UpdateSourceTrigger=PropertyChanged}"
+                         TextWrapping="Wrap"
+                         AcceptsReturn="True"
+                         MinHeight="100"
+                         Margin="0,0,0,10"
+                         Style="{StaticResource MaterialDesignOutlinedTextBox}"/>
+
+                <TextBox Grid.Row="4" 
+                         materialDesign:HintAssist.Hint="Vital Signs (Optional)"
+                         Text="{Binding CurrentNote.VitalSigns, UpdateSourceTrigger=PropertyChanged}"
+                         Margin="0,0,0,10"
+                         Style="{StaticResource MaterialDesignOutlinedTextBox}"/>
+
+                <StackPanel Grid.Row="5" 
+                           Orientation="Horizontal" 
+                           HorizontalAlignment="Right">
+                    <Button Content="Save Notes" 
+                            Command="{Binding SaveNoteCommand}"
+                            Margin="5"
+                            Style="{StaticResource MaterialDesignRaisedButton}"/>
+                    <Button Content="Mark as Completed" 
+                            Command="{Binding MarkCompletedCommand}"
+                            Margin="5"
+                            Style="{StaticResource MaterialDesignRaisedButton}"/>
+                </StackPanel>
+            </Grid>
+        </materialDesign:Card>
+    </Grid>
+</UserControl>
+

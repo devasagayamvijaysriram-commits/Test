@@ -1,0 +1,11 @@
+C:\HospitalManagement\HospitalManagement.Domain\bin\Debug\net8.0-windows\HospitalManagement.Domain.deps.json
+C:\HospitalManagement\HospitalManagement.Domain\bin\Debug\net8.0-windows\HospitalManagement.Domain.dll
+C:\HospitalManagement\HospitalManagement.Domain\bin\Debug\net8.0-windows\HospitalManagement.Domain.pdb
+C:\HospitalManagement\HospitalManagement.Domain\obj\Debug\net8.0-windows\HospitalManagement.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\HospitalManagement\HospitalManagement.Domain\obj\Debug\net8.0-windows\HospitalManagement.Domain.AssemblyInfoInputs.cache
+C:\HospitalManagement\HospitalManagement.Domain\obj\Debug\net8.0-windows\HospitalManagement.Domain.AssemblyInfo.cs
+C:\HospitalManagement\HospitalManagement.Domain\obj\Debug\net8.0-windows\HospitalManagement.Domain.csproj.CoreCompileInputs.cache
+C:\HospitalManagement\HospitalManagement.Domain\obj\Debug\net8.0-windows\HospitalManagement.Domain.dll
+C:\HospitalManagement\HospitalManagement.Domain\obj\Debug\net8.0-windows\refint\HospitalManagement.Domain.dll
+C:\HospitalManagement\HospitalManagement.Domain\obj\Debug\net8.0-windows\HospitalManagement.Domain.pdb
+C:\HospitalManagement\HospitalManagement.Domain\obj\Debug\net8.0-windows\ref\HospitalManagement.Domain.dll

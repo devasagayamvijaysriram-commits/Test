@@ -1,0 +1,15 @@
+C:\HospitalManagement\HospitalManagement.Data\bin\Debug\net8.0-windows\HospitalManagement.Data.deps.json
+C:\HospitalManagement\HospitalManagement.Data\bin\Debug\net8.0-windows\HospitalManagement.Data.dll
+C:\HospitalManagement\HospitalManagement.Data\bin\Debug\net8.0-windows\HospitalManagement.Data.pdb
+C:\HospitalManagement\HospitalManagement.Data\bin\Debug\net8.0-windows\HospitalManagement.Domain.dll
+C:\HospitalManagement\HospitalManagement.Data\bin\Debug\net8.0-windows\HospitalManagement.Domain.pdb
+C:\HospitalManagement\HospitalManagement.Data\obj\Debug\net8.0-windows\HospitalManagement.Data.csproj.AssemblyReference.cache
+C:\HospitalManagement\HospitalManagement.Data\obj\Debug\net8.0-windows\HospitalManagement.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\HospitalManagement\HospitalManagement.Data\obj\Debug\net8.0-windows\HospitalManagement.Data.AssemblyInfoInputs.cache
+C:\HospitalManagement\HospitalManagement.Data\obj\Debug\net8.0-windows\HospitalManagement.Data.AssemblyInfo.cs
+C:\HospitalManagement\HospitalManagement.Data\obj\Debug\net8.0-windows\HospitalManagement.Data.csproj.CoreCompileInputs.cache
+C:\HospitalManagement\HospitalManagement.Data\obj\Debug\net8.0-windows\Hospital.6E18F022.Up2Date
+C:\HospitalManagement\HospitalManagement.Data\obj\Debug\net8.0-windows\HospitalManagement.Data.dll
+C:\HospitalManagement\HospitalManagement.Data\obj\Debug\net8.0-windows\refint\HospitalManagement.Data.dll
+C:\HospitalManagement\HospitalManagement.Data\obj\Debug\net8.0-windows\HospitalManagement.Data.pdb
+C:\HospitalManagement\HospitalManagement.Data\obj\Debug\net8.0-windows\ref\HospitalManagement.Data.dll
